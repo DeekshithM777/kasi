@@ -6,4 +6,6 @@ print(add(a,b))
 
 a="darshan"
 
-b="hello"
+b="darshanisdon"
+
+c="dekshitb is boss"
