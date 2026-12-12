@@ -14,4 +14,6 @@ e="kannada is one"
 
 g="git is added successfully"
 
-kann=g="git is added successfully is added by deekshiht"
+kann="git is added successfully is added by deekshiht"
+
+kann11="git is added successfully is added by deekshiht and darshan"
