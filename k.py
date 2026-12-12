@@ -3,3 +3,5 @@ def add(a,b):
 a=12
 b=90
 print(add(a,b))
+
+a="i am deekshith"
